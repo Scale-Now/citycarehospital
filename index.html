@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CityCare Hospital — Trusted Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <meta name="description" content="CityCare Hospital — Compassionate, advanced medical care with experienced doctors and modern facilities." />
+  </head>
+  <body>
+    <header class="site-header" id="header">
+      <div class="container nav-container">
+        <a class="logo" href="#">CityCare <span>Hospital</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#appointment">Appointments</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn-cta" href="#appointment">Book Appointment</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-text animate-on-scroll" data-anim="fade-up">
+            <h1>Trusted Healthcare for You and Your Family</h1>
+            <p>Providing compassionate, advanced medical care with experienced doctors and modern facilities.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#appointment">Book an Appointment</a>
+              <a class="btn btn-secondary" href="#services">View Our Services</a>
+            </div>
+          </div>
+          <div class="hero-image animate-on-scroll" data-anim="fade-up">
+            <img loading="lazy" src="hero.png" alt="Doctor with patient" />
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST INDICATORS -->
+      <section class="section" id="trust">
+        <div class="container">
+          <div class="trust-grid" data-stagger="true">
+            <div class="trust-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-calendar-check trust-icon"></i>
+              <h3>20+ Years of Experience</h3>
+              <p>Decades of service delivering reliable healthcare to the community.</p>
+            </div>
+            <div class="trust-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-user-doctor trust-icon"></i>
+              <h3>Certified & Experienced Doctors</h3>
+              <p>Our team is board-certified across multiple specialties.</p>
+            </div>
+            <div class="trust-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-hospital trust-icon"></i>
+              <h3>Modern Medical Equipment</h3>
+              <p>Equipped with the latest diagnostic and treatment technologies.</p>
+            </div>
+            <div class="trust-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-ambulance trust-icon"></i>
+              <h3>24/7 Emergency Support</h3>
+              <p>Round-the-clock emergency response and critical care services.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section about" id="about">
+        <div class="container about-grid">
+          <div class="about-image animate-on-scroll" data-anim="fade-left">
+            <img loading="lazy" src="about.png" alt="Hospital building" />
+          </div>
+          <div class="about-text">
+            <h2 class="section-title animate-on-scroll" data-anim="fade-up">About CityCare Hospital</h2>
+            <p>At CityCare, patients come first. We combine a patient-centered approach with experienced medical professionals, strict hygiene standards, and a commitment to the communities we serve.</p>
+            <ul class="about-list">
+              <li><strong>Patient-first approach:</strong> Customized care plans focused on recovery and comfort.</li>
+              <li><strong>Qualified professionals:</strong> Skilled doctors, nurses, and allied staff.</li>
+              <li><strong>Hygiene & safety:</strong> Industry-standard infection control and facility cleanliness.</li>
+              <li><strong>Community trust:</strong> Trusted by families across the region.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section services" id="services">
+        <div class="container">
+          <h2 class="section-title animate-on-scroll" data-anim="fade-up">Our Medical Services</h2>
+          <div class="services-grid" data-stagger="true">
+            <article class="service-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-stethoscope service-icon"></i>
+              <h3>General Medicine</h3>
+              <p>Comprehensive primary care for adults and seniors.</p>
+            </article>
+            <article class="service-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-heart-pulse service-icon"></i>
+              <h3>Cardiology</h3>
+              <p>Advanced cardiac diagnostics and intervention services.</p>
+            </article>
+            <article class="service-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-bone service-icon"></i>
+              <h3>Orthopedics</h3>
+              <p>Expert care for bones, joints, and sports injuries.</p>
+            </article>
+            <article class="service-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-baby service-icon"></i>
+              <h3>Pediatrics</h3>
+              <p>Compassionate care for infants, children, and adolescents.</p>
+            </article>
+            <article class="service-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-venus service-icon"></i>
+              <h3>Gynecology</h3>
+              <p>Women's health services including prenatal care.</p>
+            </article>
+            <article class="service-card animate-on-scroll" data-anim="fade-up">
+              <i class="fa-solid fa-briefcase-medical service-icon"></i>
+              <h3>Emergency Care</h3>
+              <p>24/7 emergency room with rapid triage and critical care.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOCTORS -->
+      <section class="section doctors" id="doctors">
+        <div class="container">
+          <h2 class="section-title animate-on-scroll" data-anim="fade-up">Meet Our Expert Doctors</h2>
+          <div class="doctors-grid" data-stagger="true">
+            <div class="doctor-card animate-on-scroll" data-anim="fade-up">
+              <img loading="lazy" src="doctor-1.png" alt="Dr. Anita Sharma" />
+              <div class="doctor-info">
+                <h3>Dr. Anita Sharma</h3>
+                <p>Cardiologist — 15 years experience</p>
+              </div>
+            </div>
+            <div class="doctor-card animate-on-scroll" data-anim="fade-up">
+              <img loading="lazy" src="doctor-3.png" alt="Dr. Michael Lee" />
+              <div class="doctor-info">
+                <h3>Dr. Michael Lee</h3>
+                <p>Orthopedist — 12 years experience</p>
+              </div>
+            </div>
+            <div class="doctor-card animate-on-scroll" data-anim="fade-up">
+              <img loading="lazy" src="doctor-2.png" alt="Dr. Sara Patel" />
+              <div class="doctor-info">
+                <h3>Dr. Sara Patel</h3>
+                <p>Pediatrician — 10 years experience</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- APPOINTMENT FORM -->
+      <section class="section appointment" id="appointment">
+        <div class="container appointment-grid">
+          <div class="appointment-form-card animate-on-scroll" data-anim="fade-up">
+            <h2>Book an Appointment</h2>
+            <p>Fill out the form and our team will contact you to confirm.</p>
+            <form id="appointmentForm" novalidate>
+              <div class="form-row">
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+              <div class="form-row">
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" required />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div class="form-row">
+                <label for="department">Department</label>
+                <select id="department" name="department" required>
+                  <option value="">Select Department</option>
+                  <option>General Medicine</option>
+                  <option>Cardiology</option>
+                  <option>Orthopedics</option>
+                  <option>Pediatrics</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="date">Preferred Date</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+              <div class="form-row">
+                <button class="btn btn-primary" type="submit">Confirm Appointment</button>
+              </div>
+              <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+          <div class="appointment-info">
+            <h3>Need Immediate Assistance?</h3>
+            <p class="emergency">Call our emergency line: <strong>+1 (555) 123-4567</strong></p>
+            <p>Address: 123 Healthcare Ave, City, Country</p>
+            <p>Email: contact@citycare.example</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS -->
+      <section class="section testimonials">
+        <div class="container">
+          <h2 class="section-title animate-on-scroll" data-anim="fade-up">What Our Patients Say</h2>
+          <div class="testimonials-grid" data-stagger="true">
+            <blockquote class="testimonial animate-on-scroll" data-anim="fade-up">
+              <p>Excellent care and compassionate staff. My recovery was smooth thanks to CityCare.</p>
+              <footer>— Priya R. <span class="stars">★★★★★</span></footer>
+            </blockquote>
+            <blockquote class="testimonial animate-on-scroll" data-anim="fade-up">
+              <p>Professional doctors and modern facilities. Highly recommend their cardiology department.</p>
+              <footer>— Ahmed K. <span class="stars">★★★★☆</span></footer>
+            </blockquote>
+            <blockquote class="testimonial animate-on-scroll" data-anim="fade-up">
+              <p>Fast emergency response and attentive nurses. Grateful for the care my family received.</p>
+              <footer>— Maria L. <span class="stars">★★★★★</span></footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section faq" id="faq">
+        <div class="container">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="accordion">
+            <div class="accordion-item">
+              <button class="accordion-toggle">How do I book an appointment?</button>
+              <div class="accordion-panel">You can book online via the form above or call our appointments desk at +1 (555) 234-5678.</div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-toggle">Do you accept insurance?</button>
+              <div class="accordion-panel">Yes — we accept major insurance providers. Please bring your insurance details during your visit.</div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-toggle">Are emergency services available?</button>
+              <div class="accordion-panel">Yes — our emergency department is open 24/7 for critical care and urgent treatment.</div>
+            </div>
+            <div class="accordion-item">
+              <button class="accordion-toggle">What are visiting hours?</button>
+              <div class="accordion-panel">Visiting hours are 9:00 AM — 7:00 PM for general wards. ICU visiting hours may vary — please check with the reception.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <div class="contact-info animate-on-scroll" data-anim="fade-up">
+            <h2>Contact Us</h2>
+            <p>CityCare Hospital</p>
+            <p>123 Healthcare Ave, City</p>
+            <p>Phone: +1 (555) 123-4567</p>
+            <p>Email: contact@citycare.example</p>
+          </div>
+          <div class="contact-map">
+            <iframe title="CityCare location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019560000000!2d-122.419415!3d37.774929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x0!2zMzfCsDQ2JzI5LjgiTiAxMjLCsDI1JzA5LjciVw!5e0!3m2!1sen!2sus!4v0000000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky mobile CTA -->
+    <div class="bottom-cta" role="region" aria-label="Quick actions">
+      <div class="container">
+        <a class="btn btn-primary" href="#appointment">Book Appointment</a>
+        <a class="btn btn-secondary" href="tel:+15551234567" style="margin-top:.5rem;display:block">Call Now</a>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>CityCare Hospital</h3>
+          <p>Compassionate care, modern facilities, trusted professionals.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow Us</h4>
+          <div class="socials">
+            <a aria-label="facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="twitter" href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a aria-label="instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">&copy; <span id="year"></span> CityCare Hospital. All rights reserved.</div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
